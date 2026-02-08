@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Întrebare importantă 💖</title>
+    <style>
+        body {
+            background-color: #ffe6f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        #da {
+            background-color: #ff4d88;
+            color: white;
+        }
+        #nu {
+            background-color: #ccc;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Vrei să fim împreună? 💕</h1>
+    <button id="da" onclick="alert('Știam eu 😍❤️')">Da</button>
+    <button id="nu">Nu</button>
+</div>
+
+<script>
+    const nu = document.getElementById("nu");
+
+    nu.addEventListener("mouseover", () => {
+        const x = Math.random() * (window.innerWidth - 100);
+        const y = Math.random() * (window.innerHeight - 50);
+        nu.style.left = x + "px";
+        nu.style.top = y + "px";
+    });
+</script>
+
+</body>
+</html>
